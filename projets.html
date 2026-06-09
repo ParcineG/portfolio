@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Projets — Marie Parcine Gueye</title>
+  <meta name="description" content="Les projets et SAÉ de Ndeye Marie Parcine Gueye en BUT Informatique : Sokoban en C, bases de données, site web, Docker, gestion de projet et RSE." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="projets">
+  <div class="pf">
+
+    <!-- ===== Binder nav ===== -->
+    <nav class="pf-nav">
+      <div class="pf-nav__row">
+        <a class="pf-nav__brand" href="index.html#accueil"><span class="dot"></span> Marie&nbsp;P. Gueye</a>
+        <ul class="npds-tabs pf-nav__tabs" role="tablist">
+          <li role="presentation"><a class="npds-tab npds-tab--mint"     role="tab" href="competences.html">Compétences</a></li>
+          <li role="presentation"><a class="npds-tab npds-tab--peach"    role="tab" href="projets.html" aria-selected="true">Projets</a></li>
+          <li role="presentation"><a class="npds-tab npds-tab--coral"    role="tab" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="npds-btn npds-btn--ink npds-btn--sm pf-nav__cta" href="cv/CV%20Marie%20Parcine.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> CV</a>
+        <button class="pf-nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="pf-drawer"><span></span><span></span><span></span></button>
+      </div>
+      <div class="pf-nav__drawer" id="pf-drawer">
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html" aria-current="page">Projets</a>
+        <a href="contact.html">Contact</a>
+        <a class="npds-btn npds-btn--ink npds-btn--sm" href="cv/CV%20Marie%20Parcine.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> Mon CV (PDF)</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="pf-section" id="projets">
+        <div class="pf__wrap">
+          <div class="reveal">
+            <p class="pf-eyebrow">Projets</p>
+            <h2 class="pf-h2">Quelques travaux épinglés</h2>
+            <p class="pf-lead">Mes SAÉ de 1re année, illustrées : du premier jeu en C jusqu'à la gestion de projet.</p>
+          </div>
+          <div class="pf-proj-grid">
+
+            <div class="reveal" style="--rv-rot:-0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:-3deg">
+                  <span class="npds-polaroid__tape"></span>
+                  <div class="npds-polaroid__photo npds-polaroid__photo--contain" style="background-image:url('images/sae101.png')"></div>
+                  <div class="npds-polaroid__cap">mon 1er jeu</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Sokoban en C</h3>
+                  <div class="pf-proj__techs">
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="" aria-hidden="true"> C</span>
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" aria-hidden="true"> Linux</span>
+                  </div>
+                  <p class="pf-proj__desc">Jeu de Sokoban en mode non graphique, programmé en C.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="reveal" style="--rv-delay:0.07s;--rv-rot:0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:2deg">
+                  <div class="npds-polaroid__photo npds-polaroid__photo--contain" style="background-image:url('images/sae104.png')"></div>
+                  <div class="npds-polaroid__cap">modèle relationnel</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Base de données</h3>
+                  <div class="pf-proj__techs">
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" aria-hidden="true"> SQL</span>
+                  </div>
+                  <p class="pf-proj__desc">Conception UML puis implantation en Tutorial D.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="reveal" style="--rv-delay:0.14s;--rv-rot:-0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:-2deg">
+                  <span class="npds-polaroid__tape"></span>
+                  <div class="npds-polaroid__photo" style="background-image:url('images/sae105.png')"></div>
+                  <div class="npds-polaroid__cap">HTML &amp; CSS</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Site touristique</h3>
+                  <div class="pf-proj__techs">
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" aria-hidden="true"> HTML</span>
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" aria-hidden="true"> CSS</span>
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="" aria-hidden="true"> Figma</span>
+                  </div>
+                  <p class="pf-proj__desc">Site web responsive conçu sous Figma puis intégré.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="reveal" style="--rv-rot:0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:2.5deg">
+                  <span class="npds-polaroid__tape"></span>
+                  <div class="npds-polaroid__photo" style="background-image:url('images/sae103.png')"></div>
+                  <div class="npds-polaroid__cap">Docker !</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Poste de dev</h3>
+                  <div class="pf-proj__techs">
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" aria-hidden="true"> Docker</span>
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" aria-hidden="true"> Linux</span>
+                  </div>
+                  <p class="pf-proj__desc">Chaîne de traitement automatisée avec Docker &amp; Bash.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="reveal" style="--rv-delay:0.07s;--rv-rot:-0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:-2deg">
+                  <div class="npds-polaroid__photo" style="background-image:url('images/sae106.png')"></div>
+                  <div class="npds-polaroid__cap">en équipe</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Économie &amp; écologie</h3>
+                  <div class="pf-proj__techs">
+                    <span class="npds-tech npds-tech--sm"><img class="npds-tech__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" aria-hidden="true"> Git</span>
+                  </div>
+                  <p class="pf-proj__desc">Découverte de l'environnement économique et écologique de l'informatique (RSE), menée en équipe.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="reveal" style="--rv-delay:0.14s;--rv-rot:0.6deg">
+              <article>
+                <div class="npds-polaroid" style="--pol-tilt:2deg">
+                  <span class="npds-polaroid__tape"></span>
+                  <div class="npds-polaroid__photo" style="background-image:url('images/sae205.png')"></div>
+                  <div class="npds-polaroid__cap">objectif livré</div>
+                </div>
+                <div class="pf-proj__body">
+                  <h3 class="pf-proj__title">Gestion de projet</h3>
+                  <p class="pf-proj__desc">Organisation et pilotage d'un projet informatique, du recueil des besoins à la livraison.</p>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
